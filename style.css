@@ -1,0 +1,141 @@
+/*Styling background where all the flags will live.*/
+body{
+  background-color:rgb(85, 171, 171);
+  margin:100px;
+}
+
+/*Japanese flag*/
+.flag{
+  width:470px;
+  height:350px;
+  background:white;
+  display: table-cell;
+  vertical-align: middle;
+  margin: 100px; 
+  }
+ 
+  /*Note that the height of the Japanese flag will alter 
+  the Nepali flag under it. May need to adjust elements accordingly.*/
+
+
+.circle{
+  width:200px;
+  height: 200px;
+  background: red;
+  border-radius: 50%;
+  margin-left: 130px;
+}
+
+
+/*Nepali flag*/
+
+/*Top red triangle*/
+.triangle1{ 
+  margin-top: 100px; 
+  margin-left: 0px; 
+  width:0; 
+  height: 0; 
+  position: relative; 
+  border-top: 100px solid transparent; 
+  border-left: 150px solid #dc153d;
+  border-bottom:0px solid transparent; 
+  z-index:100; }
+
+
+/*Top blue triangle*/
+.triangle2{ 
+margin-top: 100px; 
+margin-left: 5px; 
+width:0; 
+height:0; 
+z-index: 90px;
+position: absolute; 
+margin-left: -5px; 
+margin-top: -108px; 
+border-top:111px solid transparent; 
+border-left:168px solid blue; 
+border-bottom: 0px solid transparent; 
+z-index:-100; }
+
+/*Bottom red triangle*/
+.triangle3{ 
+  width: 0;
+  height: 0;
+  margin-top: -40px;
+  border-top: 130px solid transparent;
+  border-left: 150px solid #dc153d; /*Color matching to image
+  of symbol.*/
+  border-bottom:0px solid transparent;
+  z-index:1;
+}
+
+
+/*Bottom blue triangle*/  
+.triangle4{
+width:0; 
+height:0; 
+z-index: -90;
+margin-left: -5px; 
+margin-top: -137px; 
+position:absolute; 
+border-top:141px solid transparent;
+border-left:168px solid blue; 
+border-bottom: 0px solid transparent; }
+
+.triangle-img{
+  position: absolute;
+  width: 50px;
+  height: auto;
+}
+
+/*Symbol that appears on top*/
+.img1{
+  top:-50px;
+  left:-130px;
+}
+
+/*Symbol that appears on bottom*/
+
+.img2{
+  z-index: 150; /*The z-index of the image needs to be greater
+  than the triangle's so that the image will appear in front.*/
+  left:120px;
+  bottom: 12px; /*Use "bottom" instead 
+  of "top" to get desired location.*/
+}
+ 
+/*Mexican flag*/
+.rectangle-green{
+  width:100px; /*Make w & h same for all rectangles*/
+  height:200px;
+  background: #006847;
+  margin:100px;
+  margin-top: -600px; /*Distance from top of page*/
+  margin-left:800px; /*Distance from Japanese flag. No need
+  for padding.*/
+}
+
+.rectangle-white{
+  width:100px;
+  height:200px;
+  background:white;
+  margin:100px;
+  /*No need to specify margin-top & margin-left, since 
+  this rectangle is placed directly next to the green one.*/
+}
+
+.rectangle-red{
+  width:100px;
+  height:200px;
+  background: #CE1126;
+  margin-top: -134px; /*Aligning top of rectangle to other.*/
+  margin-left: 100px;
+}
+
+
+.rectangle-img{
+  width:50px;
+  height:50px;
+  margin-top:80px;
+  margin-left:20px;
+}
